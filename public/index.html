@@ -1,0 +1,304 @@
+<!doctype html>
+<html lang="en-ZA">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#040508">
+  <title>TRESLE8 — AI systems built for your business</title>
+  <meta name="description" content="Building systems that leverage the best parts of AI for your business. Explore one TRESLE8 workspace for operations, people, growth and governance.">
+  <meta property="og:title" content="TRESLE8 — One platform for your whole business">
+  <meta property="og:description" content="Building systems that leverage the best parts of AI for your business.">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/png" href="assets/brand/favicon.png">
+  <link rel="preload" href="assets/fonts/SpaceGrotesk.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/PlusJakartaSans.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/motion/namib.webp" as="image">
+  <link rel="stylesheet" href="styles/main.css">
+  <link rel="stylesheet" href="styles/workspace.css">
+  <script defer src="scripts/modules-data.js"></script>
+  <script defer src="scripts/workspace.js"></script>
+  <script defer src="scripts/main.js"></script>
+  <script defer src="scripts/sculpture.js"></script>
+</head>
+<body>
+  <a href="#platform" class="skip">Skip to the platform</a>
+  <header class="mast">
+    <div class="frame head">
+      <a href="#top" class="logo" aria-label="TRESLE8 home">
+        <img width="704" height="354" src="assets/brand/logo-transparent.png" alt="TRESLE8">
+      </a>
+      <nav id="nav-links" aria-label="Main">
+        <a href="#platform">Platform</a>
+        <a href="#solutions">Solutions</a>
+        <a href="#modules">Modules</a>
+        <a href="#isolation">Security</a>
+        <a href="#founders">Founders</a>
+        <a class="mobile-only" href="https://app.tresle8.com" target="_blank" rel="noopener">Sign in</a>
+      </nav>
+      <div class="header-actions">
+        <a class="login" href="https://app.tresle8.com" target="_blank" rel="noopener">Sign in</a>
+        <a class="btn small" href="https://app.tresle8.com/#/book/agri-pilot-demo" target="_blank" rel="noopener">Book a demo</a>
+        <button class="menu mobile-only" aria-label="Menu" aria-controls="nav-links" aria-expanded="false"><i></i><i></i></button>
+      </div>
+    </div>
+  </header>
+  <div class="landscape" aria-hidden="true">
+    <div class="sand"></div>
+    <div class="veil"></div>
+  </div>
+  <div id="aperture" aria-hidden="true"></div>
+  <main>
+    <section id="top" class="scene hero active" aria-labelledby="hero-title" data-name="Overview">
+      <div class="frame layout">
+        <div class="copy">
+          <h1 id="hero-title" tabindex="-1">Building systems<br> that leverage the<br> <em>best parts of AI</em><br> for your business.</h1>
+          <p>TRESLE8 connects your people, operations and knowledge in one platform built around how you work.</p>
+          <div class="actions">
+            <a href="#platform" class="btn"><span>Explore <span class="article">the </span>platform</span></a>
+            <button class="film-link" data-film="opening"><i class="play" aria-hidden="true"></i> Watch the film <time>0:32</time></button>
+          </div>
+        </div>
+        <div class="orbit visual">
+          <div class="target coin" aria-hidden="true"></div>
+          <div class="object">
+            <img src="assets/motion/eight.webp" width="1040" height="1040" alt="" fetchpriority="high">
+            <canvas id="sculpture" width="850" height="850" tabindex="0" role="img"
+              aria-label="The TRESLE8 emblem. Eight interlocking silver pieces inside a circular rim. Drag or use the left and right keys to rotate. Home resets its angle."></canvas>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="platform" class="scene" aria-labelledby="platform-title" data-name="Platform">
+      <div class="frame layout">
+        <div class="copy">
+          <div class="eyebrow">The platform</div>
+          <h2 id="platform-title" tabindex="-1">Ask once.<br><em>See across teams.</em></h2>
+          <p>TRESLE8 Live brings answers from different parts of your business into one briefing. Pick a question to see what your team could do next.</p>
+          <div class="questions" role="group" aria-label="Choose a sample question">
+            <button data-question="0" aria-pressed="true"><span data-module="personal-ops"></span>What needs my attention today?</button>
+            <button data-question="1" aria-pressed="false"><span data-module="hr-people"></span>Who can cover Friday’s shift?</button>
+            <button data-question="2" aria-pressed="false"><span data-module="search-listening"></span>Where is demand growing?</button>
+          </div>
+        </div>
+        <div class="live target visual">
+          <div class="workspace-bar"><span><i data-module="tresle8-live"></i>TRESLE8 Live</span><small>Interactive example</small></div>
+          <div class="live-grid">
+            <div class="dock" aria-label="Open a platform screen" role="group">
+              <button data-screen="core-hub" aria-label="Core Hub" title="Core Hub"></button>
+              <button data-screen="tresle8-live" aria-label="TRESLE8 Live" title="TRESLE8 Live"></button>
+              <button data-screen="personal-ops" aria-label="Calendar &amp; Tasks" title="Calendar &amp; Tasks"></button>
+              <button data-screen="marketing-studio" aria-label="Marketing Studio" title="Marketing Studio"></button>
+              <button data-screen="hr-people" aria-label="HR, Leave &amp; Payroll" title="HR, Leave &amp; Payroll"></button>
+              <button data-screen="agents" aria-label="Workflows &amp; AI Assistants" title="Workflows &amp; AI Assistants"></button>
+            </div>
+            <div class="brief" aria-live="polite" aria-atomic="true">
+              <div id="response">
+                <div class="voice" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+                <h3 id="response-title">Two plans clash at 10:00.</h3>
+                <p id="response-copy">A customer call overlaps your site visit. Everyone on the call is free at 11:30.</p>
+                <div id="sources"></div>
+              </div>
+              <div class="options"><button class="btn small" id="action">Review change</button><button class="quiet" id="undo">Reset</button></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="solutions" class="scene cinema" aria-labelledby="solutions-title" data-name="Solutions">
+      <div class="plates visual" aria-hidden="true">
+        <img src="assets/motion/signature.webp" class="selected" alt="" width="1512" height="851">
+        <img src="assets/motion/evidence.webp" alt="" width="1512" height="851">
+        <img src="assets/motion/claim.webp" alt="" width="1512" height="851">
+      </div>
+      <div class="frame layout">
+        <div class="copy">
+          <div class="eyebrow">Connected solutions</div>
+          <div role="group" class="switch" aria-label="Choose a business outcome">
+            <button data-path="0" aria-pressed="true">Operations</button>
+            <button data-path="1" aria-pressed="false">People</button>
+            <button data-path="2" aria-pressed="false">Growth</button>
+          </div>
+          <div id="solution-story" aria-live="polite">
+            <h2 id="solutions-title" tabindex="-1">A delivery slips.<br><em>Who needs to know?</em></h2>
+            <p>When a supplier changes a delivery date, your planner can check stock and see which orders need attention. AI drafts an update for your team to review.</p>
+          </div>
+          <button id="workflow" class="btn"><span data-icon="flow"></span>See how it works</button>
+        </div>
+      </div>
+    </section>
+    <section id="modules" class="scene" aria-labelledby="modules-title" data-name="Modules">
+      <div class="device-area">
+        <div class="machine target visual" id="machine">
+          <div class="lid">
+            <div id="screen-scroll" tabindex="0" role="region" aria-label="TRESLE8 platform preview" aria-describedby="screen-guide">
+              <div id="display-sheet">
+                <img id="platform-screen" alt="TRESLE8 Core Hub" src="assets/screenshots/core-hub.png" width="1024" height="640" draggable="false" fetchpriority="low">
+                <div id="screen-nav" role="group" aria-label="Platform shortcuts"></div>
+              </div>
+            </div>
+            <span id="tour-cursor" hidden aria-hidden="true"><svg width="23" height="27" viewBox="0 0 28 32"><path d="M3 3l21 14-10 2-5 10Z" stroke="#17191b" stroke-width="2.6" stroke-linejoin="round" fill="white"/></svg></span>
+          </div>
+          <div class="deck-base" aria-hidden="true"><i></i></div>
+        </div>
+      </div>
+      <div class="presenter frame copy">
+        <div class="selection">
+          <div class="move-screen">
+            <button data-step="-1" data-icon="left" aria-label="Previous module" title="Previous module"></button>
+            <button data-step="1" data-icon="right" aria-label="Next module" title="Next module"></button>
+          </div>
+          <div class="choice">
+            <button id="all-apps" aria-label="Browse all 18 modules" aria-haspopup="dialog" aria-controls="module-picker">
+              <span id="selection-mark"></span>
+              <span class="selection-title"><small>Browse modules</small><span id="selection-name">Core Hub</span></span>
+              <i data-icon="down"></i>
+            </button>
+          </div>
+        </div>
+        <div class="reading">
+          <h2 id="modules-title" tabindex="-1" aria-live="polite">Core Hub</h2>
+          <p id="screen-guide">Select an icon on the screen or browse the modules.</p>
+        </div>
+        <div class="screen-controls">
+          <button id="play-demo" title="Play tour" aria-label="Play tour">
+            <svg width="15" height="15" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
+              <path class="play-on" d="M3 2.9Q3 1 4.7 2L14 7.25Q15.3 8 14 8.75L4.7 14Q3 15 3 13.1Z"/>
+              <rect class="play-off" x="3" y="3" width="10" height="10" rx="1"/>
+            </svg>
+            <span class="play-on">Play tour</span><span class="play-off">Stop tour</span>
+          </button>
+          <button id="fit-screen" aria-label="Fit whole screen" title="Fit whole screen"></button>
+          <button id="os-expand" aria-label="Expand workspace" data-icon="expand" title="Expand workspace" aria-pressed="false"></button>
+        </div>
+      </div>
+    </section>
+    <section id="isolation" class="scene" aria-labelledby="security-title" data-name="Security">
+      <div class="frame layout">
+        <div class="copy">
+          <div class="eyebrow">Security and governance</div>
+          <h2 id="security-title" tabindex="-1">Where does<br><em>AI stop?</em></h2>
+          <p>You choose what each person can see and which decisions need their approval.</p>
+          <div class="trust">
+            <details name="safety" open>
+              <summary><i data-icon="lock"></i>Private workspaces</summary>
+              <p>Your team starts with a private workspace. Each person’s role controls which records they can open.</p>
+            </details>
+            <details name="safety">
+              <summary><i data-icon="shield"></i>Human approval</summary>
+              <p>AI can flag a difference or prepare a draft. An authorised person reviews the change before it takes effect.</p>
+            </details>
+            <details name="safety">
+              <summary><i data-icon="history"></i>Audit trail</summary>
+              <p>See who edited, approved or sent each item and when. Internal sign-off is separate from regulatory clearance.</p>
+            </details>
+          </div>
+        </div>
+        <button class="target visual feature" data-film="evidence" aria-label="Watch Five to nine, an illustrative film about audit evidence, 24 seconds">
+          <img src="assets/motion/evidence.webp" loading="lazy" width="1512" height="851" alt="">
+          <span><i class="play"></i>Five to nine <time>0:24</time></span>
+        </button>
+      </div>
+    </section>
+    <section id="founders" class="scene cinema" aria-labelledby="offer-title" data-name="Founders">
+      <div class="plates visual" aria-hidden="true"><img class="selected" src="assets/motion/studio.webp" width="1672" height="941" alt=""></div>
+      <div class="frame layout">
+        <div class="copy">
+          <div class="eyebrow">Founders programme</div>
+          <h2 id="offer-title" tabindex="-1">What would you<br><em>build first?</em></h2>
+          <p>Bring your team’s biggest challenge to a 20&#8209;minute demo. We’ll map the work across departments and show you where AI can help.</p>
+          <div class="offer"><strong>Three months free for early partners</strong>
+            <p>Setup, onboarding and weekly sessions with our founders. Then choose founder terms for year one or export your data.</p></div>
+          <div class="actions">
+            <a class="btn" href="https://app.tresle8.com/#/book/agri-pilot-demo" target="_blank" rel="noopener">Apply for the trial</a>
+            <button class="quiet" id="return">Back to start</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="frame">
+    <button class="next" id="advance"><i class="mouse" aria-hidden="true"></i><span>Scroll to explore</span></button>
+    <nav id="steps" aria-label="Presentation sections"></nav>
+    <div id="art-controls">
+      <span id="drag-help" hidden><svg aria-hidden="true" width="26" height="22" viewBox="0 0 32 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"><path d="M20 6C26 6.5 30 8.7 30 11.2 30 14.5 23.8 17 16 17S2 14.5 2 11.2C2 8.7 6 6.5 12 6m.6 7.5 3.6 3.5-3.6 3.5M16 3v8"/></svg>Drag to rotate</span>
+      <button id="pause-art" class="circle" aria-label="Pause animation" hidden><span></span></button>
+    </div>
+    <button class="prev" id="retreat" hidden>Previous</button>
+  </footer>
+  <dialog id="module-picker" aria-labelledby="picker-title">
+    <div class="dialog-head">
+      <h2 id="picker-title">Browse modules</h2>
+      <button class="circle close" data-icon="close" aria-label="Close module list"></button>
+    </div>
+    <div class="picker-filter">
+      <label><i data-icon="search"></i><input id="search-modules" type="search" aria-label="Search modules" autocomplete="off" placeholder="Search modules" autofocus></label>
+      <label><select id="group-modules" aria-label="Filter modules">
+        <option value="all">All modules</option>
+        <option value="operations">Operations</option>
+        <option value="workforce">Workforce</option>
+        <option value="growth">Finance &amp; Growth</option>
+        <option value="governance">Governance</option>
+        <option value="bundle-a">Agri &amp; Export</option>
+      </select><i data-icon="down"></i></label>
+    </div>
+    <div id="picker-list" role="group" aria-label="Choose a platform screen"></div>
+    <div class="picker-summary"><span id="match-count" role="status"></span><button id="clear-modules" hidden>Clear filters</button></div>
+  </dialog>
+  <dialog id="path-dialog" aria-labelledby="path-title">
+    <div class="dialog-head"><div class="eyebrow">Example workflow</div><button class="circle close" data-icon="close" aria-label="Close" autofocus></button></div>
+    <h2 id="path-title"></h2>
+    <div id="connections"></div>
+    <div class="dialog-bottom"><p>Select a step to explore its module.</p><a class="btn small" target="_blank" rel="noopener" href="https://app.tresle8.com/#/book/agri-pilot-demo">Book a demo</a></div>
+  </dialog>
+  <dialog id="projector" aria-labelledby="movie-name">
+    <div class="dialog-head">
+      <h2 id="movie-name">Opening day</h2>
+      <button class="circle close" data-icon="close" aria-label="Close film" autofocus></button>
+    </div>
+    <video id="movie" controls playsinline preload="none" aria-label="Illustrative film"></video>
+    <div class="dialog-bottom"><p>Illustrative scenario</p><a class="btn small" target="_blank" rel="noopener" href="https://app.tresle8.com/#/book/agri-pilot-demo">Book a demo</a></div>
+    <details id="transcript"><summary>Read transcript</summary><p></p></details>
+    <p id="media-error" hidden>Playback is unavailable. Read the transcript or <a class="text" id="direct" href="assets/films/opening.mp4">open the MP4</a>.</p>
+  </dialog>
+    <dialog id="viewer" aria-labelledby="view-title">
+      <div class="view-head">
+        <div class="view-picker">
+          <h2 id="view-title">Platform</h2>
+          <span data-icon="down"></span>
+          <select id="jump" aria-label="Switch workspace screen"></select>
+        </div>
+        <div class="view-actions">
+          <button
+            id="previous"
+            data-icon="left"
+            title="Previous screen"
+            class="icon-button"
+            aria-label="Previous screen"
+          ></button>
+          <button
+            id="next"
+            data-icon="right"
+            title="Next screen"
+            class="icon-button"
+            aria-label="Next screen"
+          ></button>
+          <button
+            id="magnify"
+            class="icon-button"
+            aria-label="Zoom in"
+            title="Zoom in"
+            aria-pressed="false"
+          ></button>
+          <button class="icon-button close" data-icon="close" aria-label="Close" autofocus></button>
+        </div>
+      </div>
+      <div class="view-body" tabindex="0">
+        <div id="mapped-image">
+          <img id="view-image" alt="" />
+          <div id="hotspots" role="group" aria-label="Workspace shortcuts"></div>
+        </div>
+      </div>
+      <p id="view-description"></p>
+    </dialog>
+</body>
+</html>

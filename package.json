@@ -5,7 +5,8 @@
   "type": "module",
   "description": "TRESLE8 Enterprise OS Marketing Website (tresle8.com)",
   "scripts": {
-    "dev": "node server.mjs",
-    "start": "node server.mjs"
+    "dev": "node preview.mjs",
+    "start": "node preview.mjs",
+    "verify": "node verify.mjs"
   }
 }
