@@ -1,4 +1,4 @@
-// TRESLE8 Platform Catalog — ultra-concise copy matching TRESLE8 Dashboard V1.4.
+// TRESLE8 Platform Catalog — factual module copy aligned with TRESLE8 Platform v1.3.4.
 
 window.TRESLE8_SCREENS = [
   {
@@ -7,7 +7,7 @@ window.TRESLE8_SCREENS = [
     category: 'Platform',
     filterGroups: ['all'],
     screenshot: 'assets/screenshots/core-hub.png',
-    tagline: 'See the day’s priorities, risks and deadlines across your active modules.',
+    tagline: 'See today’s real priorities, risks, approvals and deadlines across active modules.',
   },
   {
     id: 'file-vault',
@@ -15,7 +15,7 @@ window.TRESLE8_SCREENS = [
     category: 'Governance',
     filterGroups: ['all', 'bundle-a', 'governance'],
     screenshot: 'assets/screenshots/file-vault.png',
-    tagline: 'Organise team files, track versions and sync folders with Drive.',
+    tagline: 'Zero-replication BYOS sync with Google Shared Drives and OneDrive, plus SHA-256 versioning.',
   },
   {
     id: 'farm',
@@ -23,7 +23,7 @@ window.TRESLE8_SCREENS = [
     category: 'Operations',
     filterGroups: ['all', 'bundle-a', 'operations'],
     screenshot: 'assets/screenshots/farm.png',
-    tagline: 'Satellite orchard maps, spray logs, and PHI harvest lockouts.',
+    tagline: 'HD satellite orchard maps, spray logs, PHI harvest lockouts and packhouse traceability.',
   },
   {
     id: 'field-service',
@@ -31,7 +31,7 @@ window.TRESLE8_SCREENS = [
     category: 'Operations',
     filterGroups: ['all', 'bundle-a', 'operations'],
     screenshot: 'assets/screenshots/field-service.png',
-    tagline: 'Offline checklists, photo evidence, sign-offs, and CAPA filing.',
+    tagline: 'Offline checklists, GPS photo evidence, digital sign-offs and 1-click CAPA filing.',
   },
   {
     id: 'inventory-erp',
@@ -39,7 +39,7 @@ window.TRESLE8_SCREENS = [
     category: 'Operations',
     filterGroups: ['all', 'bundle-a', 'operations'],
     screenshot: 'assets/screenshots/inventory-erp.png',
-    tagline: 'Stock bins, cold rooms, weighbridge slips, and dispatch.',
+    tagline: 'Multi-depot stock bins, cold-chain excursions, weighbridge tickets and fleet dispatch.',
   },
   {
     id: 'compliance-management-system',
@@ -47,7 +47,7 @@ window.TRESLE8_SCREENS = [
     category: 'Governance',
     filterGroups: ['all', 'bundle-a', 'governance'],
     screenshot: 'assets/screenshots/compliance-management-system.png',
-    tagline: 'ISO, FSSC 22000, POPIA, and export controls with auditor packs.',
+    tagline: 'ISO 9001, FSSC 22000, POPIA and EU export controls with auditor share rooms.',
   },
   {
     id: 'commerce-billing',
@@ -55,7 +55,7 @@ window.TRESLE8_SCREENS = [
     category: 'Finance',
     filterGroups: ['all', 'growth'],
     screenshot: 'assets/screenshots/commerce-billing.png',
-    tagline: 'Multi-currency quotes, invoices, recurring billing, and statements.',
+    tagline: 'Multi-currency quotes, recurring invoices, PayFast SA and B2B EFT tax statements.',
   },
   {
     id: 'agents',
@@ -63,7 +63,7 @@ window.TRESLE8_SCREENS = [
     category: 'Workforce',
     filterGroups: ['all', 'workforce'],
     screenshot: 'assets/screenshots/agents.png',
-    tagline: 'Choose from 26 workflow templates and set who reviews each action.',
+    tagline: 'Visual workflow canvas with 26 department templates and human-in-the-loop approval queues.',
   },
   {
     id: 'tresle8-live',
@@ -71,7 +71,7 @@ window.TRESLE8_SCREENS = [
     category: 'Operations',
     filterGroups: ['all', 'operations', 'workforce'],
     screenshot: 'assets/screenshots/tresle8-live.png',
-    tagline: 'Voice commands, daily briefs, and confirmed workspace actions.',
+    tagline: 'Two-way voice, camera vision co-pilot, 70+ language translation and confirmed actions.',
   },
   {
     id: 'personal-ops',
@@ -79,7 +79,7 @@ window.TRESLE8_SCREENS = [
     category: 'Operations',
     filterGroups: ['all', 'operations'],
     screenshot: 'assets/screenshots/personal-ops-public.png',
-    tagline: 'Team schedules, booking links, and meeting notes.',
+    tagline: 'Team schedules, Gantt timelines, Google & Microsoft 365 Calendar sync and guest booking.',
   },
   {
     id: 'marketing-studio',
@@ -87,7 +87,7 @@ window.TRESLE8_SCREENS = [
     category: 'Growth',
     filterGroups: ['all', 'growth'],
     screenshot: 'assets/screenshots/marketing-studio.png',
-    tagline: 'Plan campaigns and track ads across your website and outdoor placements.',
+    tagline: 'Digital, SEO and OOH billboard campaigns with Core Web Vitals and client invoicing.',
   },
   {
     id: 'operational-resilience',
@@ -95,7 +95,7 @@ window.TRESLE8_SCREENS = [
     category: 'Operations',
     filterGroups: ['all', 'operations', 'governance'],
     screenshot: 'assets/screenshots/operational-resilience.png',
-    tagline: 'Supply risk maps, live weather, and continuity plans.',
+    tagline: 'Geospatial supplier risk maps, live weather and grid advisories, and ISO 22301 continuity.',
   },
   {
     id: 'devops',
@@ -103,7 +103,7 @@ window.TRESLE8_SCREENS = [
     category: 'Operations',
     filterGroups: ['all', 'operations'],
     screenshot: 'assets/screenshots/devops.png',
-    tagline: 'Service catalog, DORA metrics, release gates, and CVEs.',
+    tagline: 'Service catalog, factual DORA metrics, SOC 2 release gates, SLO freezes and CVE SLAs.',
   },
   {
     id: 'icctv',
@@ -111,7 +111,7 @@ window.TRESLE8_SCREENS = [
     category: 'Operations',
     filterGroups: ['all', 'operations'],
     screenshot: 'assets/screenshots/icctv.png',
-    tagline: 'Live cameras, zone rules, ANPR plates, and clip pulls.',
+    tagline: 'Multi-site live cameras, polygon zone rules, ANPR plates, NVR clips and AI queries.',
   },
   {
     id: 'hr-people',
@@ -119,7 +119,7 @@ window.TRESLE8_SCREENS = [
     category: 'Workforce',
     filterGroups: ['all', 'workforce'],
     screenshot: 'assets/screenshots/hr-people.png',
-    tagline: 'Leave, shift rosters, PAYE payslips, and EMP201 summaries.',
+    tagline: 'SA BCEA leave, shift rosters, SARS PAYE/UIF/SDL payslips and EMP201 exports.',
   },
   {
     id: 'search-listening',
@@ -127,7 +127,7 @@ window.TRESLE8_SCREENS = [
     category: 'Growth',
     filterGroups: ['all', 'growth'],
     screenshot: 'assets/screenshots/search-listening.png',
-    tagline: 'Autocomplete research and weekly breakout alerts.',
+    tagline: 'Google, YouTube, Bing and Amazon autocomplete mining with weekly breakout alerts.',
   },
   {
     id: 'knowledge-base',
@@ -135,7 +135,7 @@ window.TRESLE8_SCREENS = [
     category: 'Governance',
     filterGroups: ['all', 'governance'],
     screenshot: 'assets/screenshots/knowledge-base.png',
-    tagline: 'Controlled SOPs, version diffs, and staff read-receipts.',
+    tagline: 'Controlled SOPs, semantic version diffs, SHA-256 publish stamps and staff read-receipts.',
   },
   {
     id: 'training',
@@ -143,7 +143,7 @@ window.TRESLE8_SCREENS = [
     category: 'Workforce',
     filterGroups: ['all', 'workforce', 'governance'],
     screenshot: 'assets/screenshots/training.png',
-    tagline: 'Assign training, check sign-offs and follow up before certificates expire.',
+    tagline: 'Courses, role skill matrices, SOP attestations and 30/60/90-day renewal tracking.',
   },
   {
     id: 'agent-comms',
@@ -151,7 +151,7 @@ window.TRESLE8_SCREENS = [
     category: 'Communication',
     filterGroups: ['all', 'workforce', 'growth'],
     screenshot: 'assets/screenshots/agent-comms.png',
-    tagline: 'WhatsApp, Telegram, SMS, and email with POPIA opt-outs.',
+    tagline: 'Meta WhatsApp, Telegram, SMS and webhooks with POPIA opt-out enforcement and HITL review.',
   },
   {
     id: 'marketplace',
@@ -159,6 +159,6 @@ window.TRESLE8_SCREENS = [
     category: 'Platform',
     filterGroups: ['all'],
     screenshot: 'assets/screenshots/marketplace.png',
-    tagline: 'Activate modules and integrations as your team grows.',
+    tagline: 'Activate modules, integrations and ZAR plans via PayFast SA or B2B EFT as teams grow.',
   },
 ];

@@ -6,10 +6,63 @@
   <meta name="theme-color" content="#040508">
   <title>TRESLE8 — AI systems built for your business</title>
   <meta name="description" content="Building systems that leverage the best parts of AI for your business. Explore one TRESLE8 workspace for operations, people, growth and governance.">
-  <meta property="og:title" content="TRESLE8 — One platform for your whole business">
-  <meta property="og:description" content="Building systems that leverage the best parts of AI for your business.">
+  <link rel="canonical" href="https://tresle8.com/">
   <meta property="og:type" content="website">
+  <meta property="og:site_name" content="TRESLE8">
+  <meta property="og:title" content="TRESLE8 — AI systems built for your business">
+  <meta property="og:description" content="Building systems that leverage the best parts of AI for your business. Explore one TRESLE8 workspace for operations, people, growth and governance.">
+  <meta property="og:url" content="https://tresle8.com/">
+  <meta property="og:image" content="https://tresle8.com/assets/brand/og-card.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="TRESLE8 — AI systems built for your business">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="TRESLE8 — AI systems built for your business">
+  <meta name="twitter:description" content="Building systems that leverage the best parts of AI for your business. Explore one TRESLE8 workspace for operations, people, growth and governance.">
+  <meta name="twitter:image" content="https://tresle8.com/assets/brand/og-card.png">
   <link rel="icon" type="image/png" href="assets/brand/favicon.png">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://tresle8.com/#organization",
+        "name": "TRESLE8 (PTY) LTD",
+        "legalName": "TRESLE8 (PTY) LTD",
+        "url": "https://tresle8.com/",
+        "logo": "https://tresle8.com/assets/brand/logo-transparent.png",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "12 Linde Park, 785 Bam Street",
+          "addressLocality": "Pretoria",
+          "addressRegion": "Gauteng",
+          "postalCode": "0153",
+          "addressCountry": "ZA"
+        }
+      },
+      {
+        "@type": "SoftwareApplication",
+        "@id": "https://tresle8.com/#software",
+        "name": "TRESLE8",
+        "applicationCategory": "BusinessApplication",
+        "operatingSystem": "Web",
+        "url": "https://app.tresle8.com/",
+        "publisher": {
+          "@id": "https://tresle8.com/#organization"
+        },
+        "description": "Private enterprise workspace for operations, compliance, workforce and AI assistants hosted in South Africa with zero-replication BYOS cloud storage and cryptographic audit trails.",
+        "offers": {
+          "@type": "Offer",
+          "price": "9500",
+          "priceCurrency": "ZAR",
+          "availability": "https://schema.org/InStock",
+          "url": "https://app.tresle8.com/#/book/agri-pilot-demo"
+        }
+      }
+    ]
+  }
+  </script>
   <link rel="preload" href="assets/fonts/SpaceGrotesk.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/PlusJakartaSans.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/motion/namib.webp" as="image">
@@ -33,10 +86,16 @@
         <a href="#modules">Modules</a>
         <a href="#isolation">Security</a>
         <a href="#founders">Founders</a>
-        <a class="mobile-only" href="https://app.tresle8.com" target="_blank" rel="noopener">Sign in</a>
+        <a class="mobile-only" href="https://app.tresle8.com/" target="_blank" rel="noopener">Sign in</a>
+        <a class="mobile-only" href="https://app.tresle8.com/" target="_blank" rel="noopener">Create workspace</a>
+        <div class="drawer-legal mobile-only" aria-label="Legal and POPIA">
+          <a href="https://app.tresle8.com/#/legal/terms" target="_blank" rel="noopener">Terms</a>
+          <a href="https://app.tresle8.com/#/legal/privacy" target="_blank" rel="noopener">Privacy &amp; POPIA</a>
+          <a href="https://app.tresle8.com/#/legal/refunds" target="_blank" rel="noopener">Refunds</a>
+        </div>
       </nav>
       <div class="header-actions">
-        <a class="login" href="https://app.tresle8.com" target="_blank" rel="noopener">Sign in</a>
+        <a class="login" href="https://app.tresle8.com/" target="_blank" rel="noopener">Sign in</a>
         <a class="btn small" href="https://app.tresle8.com/#/book/agri-pilot-demo" target="_blank" rel="noopener">Book a demo</a>
         <button class="menu mobile-only" aria-label="Menu" aria-controls="nav-links" aria-expanded="false"><i></i><i></i></button>
       </div>
@@ -150,7 +209,7 @@
           <div class="choice">
             <button id="all-apps" aria-label="Browse all 18 modules" aria-haspopup="dialog" aria-controls="module-picker">
               <span id="selection-mark"></span>
-              <span class="selection-title"><small>Browse modules</small><span id="selection-name">Core Hub</span></span>
+              <span class="selection-title"><small>Browse modules</small><span id="selection-name">Core Hub</span><span id="selection-tagline">See today’s real priorities, risks, approvals and deadlines across active modules.</span></span>
               <i data-icon="down"></i>
             </button>
           </div>
@@ -180,16 +239,20 @@
           <p>You choose what each person can see and which decisions need their approval.</p>
           <div class="trust">
             <details name="safety" open>
-              <summary><i data-icon="lock"></i>Private workspaces</summary>
-              <p>Your team starts with a private workspace. Each person’s role controls which records they can open.</p>
+              <summary><i data-icon="lock"></i>Private workspaces &amp; SA residency</summary>
+              <p>Hosted in Johannesburg (africa-south1) and built for POPIA. Every workspace starts empty from day one — zero demo data.</p>
             </details>
             <details name="safety">
-              <summary><i data-icon="shield"></i>Human approval</summary>
-              <p>AI can flag a difference or prepare a draft. An authorised person reviews the change before it takes effect.</p>
+              <summary><i data-icon="cloud"></i>Zero-replication BYOS storage</summary>
+              <p>Connect your own Google Shared Drives or Microsoft OneDrive and SharePoint. Your files stay in your cloud and are never duplicated.</p>
             </details>
             <details name="safety">
-              <summary><i data-icon="history"></i>Audit trail</summary>
-              <p>See who edited, approved or sent each item and when. Internal sign-off is separate from regulatory clearance.</p>
+              <summary><i data-icon="shield"></i>Enterprise SSO &amp; human approval</summary>
+              <p>Sign in with Google Workspace or Microsoft 365 SSO under Levels 1–5 RBAC. Every AI action requires explicit confirmation before writing a record.</p>
+            </details>
+            <details name="safety">
+              <summary><i data-icon="history"></i>Cryptographic audit trail</summary>
+              <p>An immutable SHA-256 ledger logs every approval, AI action and document version. Internal sign-off is separate from regulatory clearance.</p>
             </details>
           </div>
         </div>
@@ -210,15 +273,25 @@
             <p>Setup, onboarding and weekly sessions with our founders. Then choose founder terms for year one or export your data.</p></div>
           <div class="actions">
             <a class="btn" href="https://app.tresle8.com/#/book/agri-pilot-demo" target="_blank" rel="noopener">Apply for the trial</a>
+            <button class="btn-outline" id="open-plans" aria-haspopup="dialog" aria-controls="plans-dialog">View plans &amp; billing</button>
             <button class="quiet" id="return">Back to start</button>
           </div>
+          <nav class="legal-links" aria-label="Legal and POPIA">
+            <a href="https://app.tresle8.com/#/legal/terms" target="_blank" rel="noopener">Terms</a>
+            <a href="https://app.tresle8.com/#/legal/privacy" target="_blank" rel="noopener">Privacy &amp; POPIA</a>
+            <a href="https://app.tresle8.com/#/legal/refunds" target="_blank" rel="noopener">Refunds</a>
+          </nav>
         </div>
       </div>
     </section>
   </main>
   <footer class="frame">
-    <button class="next" id="advance"><i class="mouse" aria-hidden="true"></i><span>Scroll to explore</span></button>
-    <nav id="steps" aria-label="Presentation sections"></nav>
+    <button class="next" id="advance"><i class="mouse" aria-hidden="true"></i><i class="swipe-hint" data-icon="swipe" aria-hidden="true"></i><span>Scroll to explore</span></button>
+    <div class="steps-dock">
+      <button class="slide-arrow" id="slide-prev" data-icon="left" aria-label="Previous section" title="Previous section"></button>
+      <nav id="steps" aria-label="Presentation sections"></nav>
+      <button class="slide-arrow" id="slide-next" data-icon="right" aria-label="Next section" title="Next section"></button>
+    </div>
     <div id="art-controls">
       <span id="drag-help" hidden><svg aria-hidden="true" width="26" height="22" viewBox="0 0 32 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"><path d="M20 6C26 6.5 30 8.7 30 11.2 30 14.5 23.8 17 16 17S2 14.5 2 11.2C2 8.7 6 6.5 12 6m.6 7.5 3.6 3.5-3.6 3.5M16 3v8"/></svg>Drag to rotate</span>
       <button id="pause-art" class="circle" aria-label="Pause animation" hidden><span></span></button>
@@ -243,6 +316,43 @@
     </div>
     <div id="picker-list" role="group" aria-label="Choose a platform screen"></div>
     <div class="picker-summary"><span id="match-count" role="status"></span><button id="clear-modules" hidden>Clear filters</button></div>
+  </dialog>
+  <dialog id="plans-dialog" aria-labelledby="plans-title">
+    <div class="dialog-head">
+      <div class="eyebrow">Plans &amp; billing</div>
+      <button class="circle close" data-icon="close" aria-label="Close plans and billing" autofocus></button>
+    </div>
+    <h2 id="plans-title">Transparent ZAR plans</h2>
+    <p class="plans-lead">Monthly commercial terms from TRESLE8 (PTY) LTD — no lock-in and zero demo data.</p>
+    <div class="plans-grid">
+      <article class="plan-card featured">
+        <div class="plan-meta"><span>Early partners</span><strong>Three months free</strong></div>
+        <h3>Founders Programme</h3>
+        <p>Three months free setup, onboarding and weekly sessions with our founders. Then choose Year-1 founder terms or export your data with no lock-in.</p>
+      </article>
+      <article class="plan-card">
+        <div class="plan-meta"><span>5 core modules · up to 20 users · 1 site</span><strong>From R9,500/mo ex VAT</strong></div>
+        <h3>Agri &amp; Export Bundle A</h3>
+        <p>Compliance Management, Farm &amp; Agri-Operations, Warehouse &amp; Fleet Logistics, Field Service &amp; Inspections, and File Vault.</p>
+        <ul class="plan-rates">
+          <li><span>90-day pilot</span><strong>R9,500/mo <em>(R18,000 setup waived)</em></strong></li>
+          <li><span>Year-1 locked founder rate</span><strong>R14,500/mo</strong></li>
+          <li><span>Standard commercial rate</span><strong>R18,500/mo</strong></li>
+        </ul>
+      </article>
+      <article class="plan-card">
+        <div class="plan-meta"><span>Monthly in ZAR · No lock-in</span><strong>PayFast SA &amp; B2B EFT</strong></div>
+        <h3>Modular App Store</h3>
+        <p>Start with only the modules your teams need and add capacity as you grow. Pay monthly via PayFast SA or B2B EFT Tax Invoice from TRESLE8 (PTY) LTD.</p>
+      </article>
+    </div>
+    <div class="dialog-bottom plans-actions">
+      <p>Questions on multi-site rollout? Book a 20&#8209;minute walkthrough.</p>
+      <div class="plans-ctas">
+        <a class="btn-outline small" href="https://app.tresle8.com/" target="_blank" rel="noopener">Create workspace</a>
+        <a class="btn small" href="https://app.tresle8.com/#/book/agri-pilot-demo" target="_blank" rel="noopener">Book a demo</a>
+      </div>
+    </div>
   </dialog>
   <dialog id="path-dialog" aria-labelledby="path-title">
     <div class="dialog-head"><div class="eyebrow">Example workflow</div><button class="circle close" data-icon="close" aria-label="Close" autofocus></button></div>
@@ -294,7 +404,7 @@
       </div>
       <div class="view-body" tabindex="0">
         <div id="mapped-image">
-          <img id="view-image" alt="" />
+          <img id="view-image" alt="" hidden />
           <div id="hotspots" role="group" aria-label="Workspace shortcuts"></div>
         </div>
       </div>

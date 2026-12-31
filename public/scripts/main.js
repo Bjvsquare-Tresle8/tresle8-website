@@ -18,8 +18,10 @@
     expand: 'M4 9V4h5m6 0h5v5M4 15v5h5m6 0h5v-5',
     search: 'M18 10.5a7.5 7.5 0 1 1-15 0 7.5 7.5 0 0 1 15 0ZM16 16l5 5',
     lock: 'M5 10h14a1 1 0 0 1 1 1v9a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1v-9a1 1 0 0 1 1-1zM8 10V7a4 4 0 1 1 8 0v3m-4 5v2',
+    cloud: 'M6.5 19h11a4.5 4.5 0 0 0 .9-8.9A6 6 0 0 0 6.8 8.2 4.2 4.2 0 0 0 6.5 19Z',
     shield: 'M12 2 3.5 5.5V11c0 5 4.7 8.9 8.5 11 3.8-2.1 8.5-6 8.5-11V5.5ZM8 12l2.8 2.8L16 9',
     history: 'M3.5 11a9 9 0 1 1 1.7 6.4M3.5 5v6h5.2M12 7v5l3.3 2.5',
+    swipe: 'M12 18V6m-4.5 4.5L12 6l4.5 4.5M8 21h8',
     check: 'M21 12a9 9 0 1 1-9-9 9 9 0 0 1 9 9ZM8 12l3 3 5-6',
     plus: 'M12 5v14M5 12h14',
     minus: 'M5 12h14',
@@ -161,6 +163,7 @@
   function inspect(id, items = screens) {
     collection = items;
     shown = byId.get(id);
+    shot.hidden = false;
     shot.src = shown.screenshot;
     shot.alt = shown.name + ' workspace';
     jump.value = id;
@@ -173,6 +176,11 @@
     else if (!viewer.contains(document.activeElement)) pane.focus({ preventScroll: true });
     setZoom(false);
   }
+  viewer.addEventListener('close', () => {
+    shot.hidden = true;
+    shot.removeAttribute('src');
+    shot.alt = '';
+  });
   const move = (delta) => {
     const n = collection.length;
     if (n > 1) inspect(collection[(collection.indexOf(shown) + n + delta) % n].id, collection);
@@ -358,6 +366,16 @@
   }
   $$('[data-film]').forEach(b=>b.onclick=()=>screenFilm(b.dataset.film));
   projector.onclose=()=>{ movie.pause();movie.replaceChildren();movie.removeAttribute('src');movie.load() };
+  const plansDialog = $('#plans-dialog'), openPlans = $('#open-plans');
+  if (plansDialog && openPlans) {
+    openPlans.onclick = () => {
+      plansDialog.showModal();
+      plansDialog.scrollTop = 0;
+    };
+    plansDialog.addEventListener('close', () => {
+      if (slots[current].id === 'founders') openPlans.focus({ preventScroll: true });
+    });
+  }
   $$('dialog').forEach(d=>{
     $('.close',d).onclick=()=>d.close();
     d.onclick=e=>{
@@ -368,6 +386,7 @@
   });
 
   const menu=$('.menu'),head=$('.head'), pager=$('#steps'), advance=$('#advance'),retreat=$('#retreat');
+  const slidePrev=$('#slide-prev'), slideNext=$('#slide-next');
   const lens=$('#aperture'), aliases={showcase:'platform',approach:'solutions'};
   const ease='cubic-bezier(.65,.01,.16,1)', lift='cubic-bezier(.2,.74,.23,1)';
   let current=0, animations=[], unlockAt=0, timer, revealTimer;
@@ -409,10 +428,24 @@
     }
     $('#art-controls').hidden=current!==0;
     retreat.hidden=!current;
-    $('.mouse',advance).hidden=last;
-    $('span',advance).textContent=!current?(matchMedia('(pointer:coarse)').matches?'Swipe to explore':'Scroll to explore'):last?'© TRESLE8 2026':'Next · '+slots[current+1].dataset.name;
+    for (const hint of $$('.mouse,.swipe-hint', advance)) hint.hidden = last;
+    $('span',advance).textContent=!current?(matchMedia('(pointer:coarse)').matches?'Swipe to explore':'Scroll to explore'):last?'© TRESLE8 (PTY) LTD 2026':'Next · '+slots[current+1].dataset.name;
     advance.disabled=last;
     advance.style.opacity=last?'1':'';
+    if (slidePrev) {
+      const prevSlot = slots[current - 1];
+      slidePrev.disabled = !prevSlot;
+      const label = prevSlot ? 'Previous section: ' + prevSlot.dataset.name : 'Previous section';
+      slidePrev.title = label;
+      slidePrev.setAttribute('aria-label', label);
+    }
+    if (slideNext) {
+      const nextSlot = slots[current + 1];
+      slideNext.disabled = !nextSlot;
+      const label = nextSlot ? 'Next section: ' + nextSlot.dataset.name : 'Next section';
+      slideNext.title = label;
+      slideNext.setAttribute('aria-label', label);
+    }
     if(current===0)window.dispatchEvent(new CustomEvent('mark-state',{detail:'active'}));
   }
   function finish(){
@@ -498,6 +531,8 @@
   }
   advance.onclick=()=>go(current+1);
   retreat.onclick=()=>go(current-1);
+  if(slidePrev)slidePrev.onclick=()=>go(current-1);
+  if(slideNext)slideNext.onclick=()=>go(current+1);
   $('#return').onclick=()=>go(0);
   document.addEventListener('click',e=>{
     if(!e.target.closest('.menu'))closeMenu();
@@ -508,7 +543,7 @@
     e.preventDefault();go(n);
   });
   window.addEventListener('hashchange',()=>go(Math.max(0,indexOfHash(location.hash)),'read'));
-  const editing=el=>el.closest('input,textarea,select,[contenteditable=true]');
+  const editing=el=>!!(el?.closest?.('input,textarea,select,[contenteditable=true]'));
   const blocked=()=>!!$('dialog[open]')||head.classList.contains('open');
   const position=()=>{
     const el=slots[current];
@@ -519,7 +554,7 @@
   let accumulated=0,lastWheel=0,wheelDirection=0,consumed=false;
   window.addEventListener('wheel',e=>{
     if(e.ctrlKey||e.metaKey||blocked()||e.defaultPrevented||Math.abs(e.deltaX)>Math.abs(e.deltaY)||!e.deltaY)return;
-    if(e.target.closest('select') || desktop.expanded())return;
+    if(e.target?.closest?.('select') || desktop.expanded())return;
     const now=performance.now(),dir=Math.sign(e.deltaY),raw=Math.abs(e.deltaY)*(e.deltaMode===1?18:e.deltaMode===2?innerHeight:1);
     if(now-lastWheel>175||dir!==wheelDirection){accumulated=0;consumed=false}
     lastWheel=now;wheelDirection=dir;
@@ -538,7 +573,7 @@
     gesture=null;
     if(e.touches.length!==1||blocked()||editing(e.target))return;
     const finger=e.touches[0];
-    gesture={pan:desktop.pans(e.target),inside:desktop.edges(e.target),x:finger.clientX,y:finger.clientY,index:current,edges:position(),time:performance.now(),art:e.target.closest('.object')};
+    gesture={pan:desktop.pans(e.target),inside:desktop.edges(e.target),x:finger.clientX,y:finger.clientY,index:current,edges:position(),time:performance.now(),art:e.target?.closest?.('.object')};
   },{passive:true});
   document.addEventListener('touchcancel',()=>gesture=null,{passive:true});
   document.addEventListener('touchend',e=>{
@@ -557,7 +592,7 @@
   document.addEventListener('keydown',e=>{
     if(e.key==='Escape'&&head.classList.contains('open')){closeMenu();menu.focus();return}
     if(e.defaultPrevented||e.ctrlKey||e.altKey||e.metaKey||blocked()||editing(e.target))return;
-    if(e.key===' '&&e.target.closest('a,button,summary'))return;
+    if(e.key===' '&&e.target?.closest?.('a,button,summary'))return;
     if(slots[current].id==='modules' && desktop.key(e))return;
     if(e.key==='Home'||e.key==='End'){e.preventDefault();go(e.key==='Home'?0:slots.length-1);return}
     const d=['ArrowDown','ArrowRight','PageDown'].includes(e.key)?1:

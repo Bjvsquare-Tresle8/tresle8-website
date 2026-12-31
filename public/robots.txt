@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://tresle8.com/sitemap.xml

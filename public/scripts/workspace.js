@@ -7,7 +7,7 @@ window.mountWorkspace = function ({ $, $$, byId, modules, mapScreen, moduleIcon,
   const expand = $('#os-expand'), fit = $('#fit-screen'), play = $('#play-demo');
   const picker = $('#module-picker'), search = $('#search-modules'), group = $('#group-modules');
   const list = $('#picker-list'), clear = $('#clear-modules'), launcher = $('#all-apps');
-  const cursor = $('#tour-cursor'), guide = $('#screen-guide');
+  const cursor = $('#tour-cursor'), guide = $('#screen-guide'), tagline = $('#selection-tagline');
   const portrait = matchMedia('(max-aspect-ratio:11/10) and (min-height:515px)');
   const sequence = ['core-hub', ...modules.map(m => m.id), 'marketplace'];
   let current = 'core-hub', size = 'auto', playing = false, timer = 0;
@@ -129,6 +129,10 @@ window.mountWorkspace = function ({ $, $$, byId, modules, mapScreen, moduleIcon,
       machine.style.setProperty('--ratio', 1024/height);
       $('#selection-mark').innerHTML = moduleIcon(id);
       $('#selection-name').textContent = $('#modules-title').textContent = item.name;
+      if (tagline) {
+        tagline.textContent = item.tagline;
+        tagline.title = item.tagline;
+      }
       launcher.title = item.name + ' · Browse all 18 modules';
       guide.textContent = item.tagline;
       mapScreen(item, nav, show, openPicker);
